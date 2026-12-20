@@ -17,7 +17,7 @@
 
 > 安装包：`@lingda-ai/dsh-plugin-skyport`
 > 发版归属：本仓是 npm 上 `@lingda-ai/dsh-plugin-skyport` 的归属仓库，也是本包的源码主仓；开发、Issue 与 PR、发版都在本仓进行（2026-12-18 起，合仓仅保留元包与旧快照）。
-> 国内镜像：[Gitee](https://gitee.com/linzhengtong/dsh-plugin-skyport)（访问更快，内容与主干同源）
+> 国内镜像：[Gitee](https://gitee.com/lingdaai/dsh-plugin-skyport)（访问更快，内容与主干同源）
 
 
 > 套件的驾驶舱：一屏回答"今天花得对吗、预算还剩多少、改坏了能不能退回"。
