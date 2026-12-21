@@ -1,13 +1,13 @@
 {
   "name": "dsh-plugin-skyport",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "无 scope 安装名：空港总览（依赖 @lingda-ai/dsh-plugin-skyport）。",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lingda-ai/dsh-plugin-skyport.git"
+    "url": "git+https://github.com/lingdawork/dsh-plugin-skyport.git"
   },
-  "homepage": "https://github.com/lingda-ai/dsh-plugin-skyport#readme",
+  "homepage": "https://github.com/lingdawork/dsh-plugin-skyport#readme",
   "keywords": [
     "dsh",
     "dsh-plugin",

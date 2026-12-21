@@ -1,7 +1,9 @@
-> **本仓是 `@lingda-ai/dsh-plugin-skyport` 的源码主仓**（2026-12-18 起）。开发、Issue 与 PR、发版都在本仓进行；合仓 [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) 仅保留元包与旧快照。
+> **本仓是 `@lingda-ai/dsh-plugin-skyport` 的源码主仓**（2026-12-18 起）。开发、Issue 与 PR、发版都在本仓进行；合仓 [lingda-ai/skyport-kit](https://github.com/lingdawork/skyport-kit) 仅保留元包与旧快照。
 > **收录声明 / Listing statement**：本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 > This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
 > 分类 / Category：UI 与体验（`interface`）
+
+> 仓库已迁至 `github.com/lingdawork/dsh-plugin-skyport`。npm 包作用域暂仍为 `@lingda-ai/*`（已发布版本可继续安装），迁到 `@lingdawork/*` 后本行会更新。
 
 # 空港 Skyport · 套件驾驶舱
 
@@ -10,7 +12,7 @@
 > 单机五件一次装齐（空港/账本/航油/黑匣子/机库）：`dsh plugin --profile web add @lingda-ai/dsh-plugin-skyport-kit`；塔台与链路单独装。
 > **能力边界**：只读消费其他包的服务，自身不采集数据。
 >
-> 同套件：[账本](https://github.com/lingda-ai/dsh-plugin-ledger) · [航油](https://github.com/lingda-ai/dsh-plugin-quota) · [黑匣子](https://github.com/lingda-ai/dsh-plugin-replay) · [塔台](https://github.com/lingda-ai/dsh-plugin-tower) · [链路](https://github.com/lingda-ai/dsh-plugin-hublink) · [机库](https://github.com/lingda-ai/dsh-plugin-vault) · [空港](https://github.com/lingda-ai/dsh-plugin-skyport)
+> 同套件：[账本](https://github.com/lingdawork/dsh-plugin-ledger) · [航油](https://github.com/lingdawork/dsh-plugin-quota) · [黑匣子](https://github.com/lingdawork/dsh-plugin-replay) · [塔台](https://github.com/lingdawork/dsh-plugin-tower) · [链路](https://github.com/lingdawork/dsh-plugin-hublink) · [机库](https://github.com/lingdawork/dsh-plugin-vault) · [空港](https://github.com/lingdawork/dsh-plugin-skyport)
 >
 > *Suite: cost, budget, replay, watch, audit relay, rollback and one overview pane — one price table, one audit trail. Works standalone on one machine; cross-machine aggregation and central policy require the Hub console (via `hublink`).*
 
@@ -34,11 +36,11 @@
 
 ## 在 DSH Desktop 里长什么样
 
-![空港 · 今日总览](https://cdn.jsdelivr.net/gh/lingda-ai/dsh-plugin-skyport@main/docs/assets/panel.png)
+![空港 · 今日总览](https://cdn.jsdelivr.net/gh/lingdawork/dsh-plugin-skyport@main/docs/assets/panel.png)
 
-> 真实渲染：今日 5 个会话 / ¥0.0124 / 预算用掉 0.2%，三个站点 online。实测环境：DeepSeek Harness 0.2.3-alpha.3 的 web profile + 本插件 0.1.x，安装步骤、验证结论与踩坑记录见 [dsh-desktop/docs/verified-install.md](https://github.com/lingda-ai/dsh-desktop/blob/main/docs/verified-install.md)。
+> 真实渲染：今日 5 个会话 / ¥0.0124 / 预算用掉 0.2%，三个站点 online。实测环境：DeepSeek Harness 0.2.3-alpha.3 的 web profile + 本插件 0.1.x，安装步骤、验证结论与踩坑记录见 [dsh-desktop/docs/verified-install.md](https://github.com/lingdawork/dsh-desktop/blob/main/docs/verified-install.md)。
 
-和它常一起装的是：[账本](https://github.com/lingda-ai/dsh-plugin-ledger)、[航油](https://github.com/lingda-ai/dsh-plugin-quota)、[机库](https://github.com/lingda-ai/dsh-plugin-vault)。想一次装齐就直接用元包 [空港套件](https://github.com/lingda-ai/dsh-plugin-skyport-kit)。
+和它常一起装的是：[账本](https://github.com/lingdawork/dsh-plugin-ledger)、[航油](https://github.com/lingdawork/dsh-plugin-quota)、[机库](https://github.com/lingdawork/dsh-plugin-vault)。想一次装齐就直接用元包 [空港套件](https://github.com/lingdawork/dsh-plugin-skyport-kit)。
 
 ## 为什么总览不自己算钱
 
@@ -128,7 +130,7 @@ npm run verify  # 真机：在 acp profile 里确认工具注册与面板契约
 ## 装不上？进群
 
 - 微信搜一搜公众号 **「林正深研」**（ID `linzhengview`），关注后回复 **「群」** 拿入群方式（公众号码是静态码，不会过期）
-- 用法问题请开 [Discussions](https://github.com/lingda-ai/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
+- 用法问题请开 [Discussions](https://github.com/lingdawork/dsh-desktop/discussions)，答案能被搜到，不用在群里反复问
 
 ## 许可
 
